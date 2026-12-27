@@ -1266,3 +1266,13 @@ entries:
     transport: [remote]
     official: true
     tags: [analytics, seo, ai-traffic, web-analytics]
+
+  - id: makio-3d-printing
+    name: Makio
+    kind: server
+    category: commerce
+    url: https://makio.cl/desarrolladores/mcp
+    description: Hosted Streamable HTTP MCP server (https://makio.cl/mcp, no auth) that measures and quotes STL, 3MF, OBJ and STEP files, designs parts from measurements, and prepares 3D print orders delivered in Chile. Quoting is free; the person reviews and pays for the printed parts on the website.
+    transport: [remote]
+    official: true
+    tags: [3d-printing, cad, commerce, chile, remote]

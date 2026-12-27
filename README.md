@@ -189,6 +189,7 @@ Legend: ✅ = Official / reference project · Transport: `stdio`/`sse`/`remote`
 
 ### Commerce
 
+- [Makio](https://makio.cl/desarrolladores/mcp) ✅ `remote` — Hosted Streamable HTTP MCP server (https://makio.cl/mcp, no auth) that measures and quotes STL, 3MF, OBJ and STEP files, designs parts from measurements, and prepares 3D print orders delivered in Chile. Quoting is free; the person reviews and pays for the printed parts on the website. — `3d-printing`, `cad`, `commerce`, `chile`
 - [PlushSource MCP](https://github.com/quickman924/plushsource-mcp) `stdio` — Local stdio server for the PlushSource directory of custom plush manufacturers; search and compare published MOQ, lead times, OEM/ODM and certifications. Facts are recorded as stated by the manufacturers, and a listing is not an endorsement. No API key or network calls. — `plush`, `manufacturing`, `sourcing`, `directory`
 - [ZeroAi MCP](https://github.com/shaodianzuo-code/zeroai-mcp) `stdio` — Local stdio server for the ZeroAi storefront; search AI membership and CDK products, check stock, and get purchase links. Read-only, with no API key; it does not place orders or take payment, and purchases are completed on the website. — `storefront`, `catalog`, `ai-membership`, `read-only`
 
